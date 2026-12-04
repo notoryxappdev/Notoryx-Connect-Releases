@@ -37,13 +37,14 @@ Most mesh apps are built for poking at radios at your desk. NOTORYX Connect is b
 - **Try it without a radio.** Demo mode gives you a pretend radio and mesh to explore. Nothing is sent.
 - **It's free and open source.** GPL-3.0, independently built, with its own identity. In English, Spanish, French and German.
 
-## Latest: v1.0.0-beta.59 (4 December 2026)
+## Latest: v1.0.0-beta.60 (4 December 2026)
 
-**[v1.0.0-beta.59](../../releases/v1.0.0-beta.59)** (build 75): share your drives with the public NOTORYX coverage map. A finished drive has a new card, **Share with the coverage map**. Sharing is off until you turn it on, a drive goes only when you press Upload, and **Erase my uploads** removes everything your phone sent. Test beta, not yet tried on a phone or with a radio.
+**[v1.0.0-beta.60](../../releases/v1.0.0-beta.60)** (build 76): sharing a drive with the public NOTORYX coverage map now takes far fewer steps. The sharing card sits at the top of the Drive screen, the app asks when a drive ends, one button sends every unsent drive, and you can choose to always upload. Sharing stays off until you turn it on. Test beta, not yet tried on a phone or with a radio.
 
 > **Android: new signing key.** Since beta.57 the app is signed with a new key, so newer betas won't install over beta.56 or older. Back up first (**Settings → Your data → Phone data backup**), uninstall Connect, install the newest beta, then restore. Updates work normally after that.
 
 ### New since beta.31
+- **Easier coverage sharing:** the card is at the top of the Drive screen, the app asks to upload when a drive ends, **Upload all unsent drives** sends the rest, and **Always upload when a drive ends** is there if you never want to be asked (beta.60).
 - **Coverage sharing:** add a finished drive to the public coverage map at coverage.meshmayhem.org. Off by default. Uploads hold areas about 1 km across, never your route, exact positions, messages or your radio's identity, and the first and last 2 areas of each drive are left out (beta.59).
 - **Clearer message results:** Heard by mesh, a plain reason when a message fails, one automatic retry when the other radio lacks your key, and Not confirmed for messages left waiting at disconnect (beta.58).
 - **Trace history, a message hops chart and a WebSocket Wi-Fi link** (beta.58).
@@ -204,7 +205,7 @@ Shipped between v1.0.0-beta.5 and v1.0.0-beta.31. See each release for details.
 
 The `.aab` is for the Play Store, not for installing directly. There is no iPhone release yet.
 
-Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.59** (build 75).
+Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.60** (build 76).
 
 ## Install on Android
 
