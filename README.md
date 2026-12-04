@@ -37,13 +37,17 @@ Most mesh apps are built for poking at radios at your desk. NOTORYX Connect is b
 - **Try it without a radio.** Demo mode gives you a pretend radio and mesh to explore. Nothing is sent.
 - **It's free and open source.** GPL-3.0, independently built, with its own identity. In English, Spanish, French and German.
 
-## Latest: v1.0.0-beta.57 (3 December 2026)
+## Latest: v1.0.0-beta.59 (4 December 2026)
 
-**[v1.0.0-beta.57](../../releases/v1.0.0-beta.57)** (build 72): better wardriving. A drive pauses instead of ending when the radio or GPS drops, each drive saves the radio settings it ran on, a **Driving view** with big numbers keeps the screen on, and **Test signal here** checks a nearby node with one tap. Test beta, not yet tried on a phone or with a radio.
+**[v1.0.0-beta.59](../../releases/v1.0.0-beta.59)** (build 75): share your drives with the public NOTORYX coverage map. A finished drive has a new card, **Share with the coverage map**. Sharing is off until you turn it on, a drive goes only when you press Upload, and **Erase my uploads** removes everything your phone sent. Test beta, not yet tried on a phone or with a radio.
 
-> **Android: new signing key.** beta.57 is signed with a new key, so it won't install over beta.56 or older. Back up first (**Settings → Your data → Phone data backup**), uninstall Connect, install beta.57, then restore. Updates work normally after that.
+> **Android: new signing key.** Since beta.57 the app is signed with a new key, so newer betas won't install over beta.56 or older. Back up first (**Settings → Your data → Phone data backup**), uninstall Connect, install the newest beta, then restore. Updates work normally after that.
 
 ### New since beta.31
+- **Coverage sharing:** add a finished drive to the public coverage map at coverage.meshmayhem.org. Off by default. Uploads hold areas about 1 km across, never your route, exact positions, messages or your radio's identity, and the first and last 2 areas of each drive are left out (beta.59).
+- **Clearer message results:** Heard by mesh, a plain reason when a message fails, one automatic retry when the other radio lacks your key, and Not confirmed for messages left waiting at disconnect (beta.58).
+- **Trace history, a message hops chart and a WebSocket Wi-Fi link** (beta.58).
+- **Save a backup to a folder on the phone**, with the password asked twice (beta.58).
 - **Wardriving:** drives pause on a dropped radio or GPS and carry on when it's back, radio settings saved per drive with filters, a Driving view, fade and Center on the coverage map, **Test signal here**, and an optional auto start when the radio connects (beta.57).
 - **Lists no longer hide their last lines** behind the navigation bar, and **traceroute shows where a path stops** (beta.57).
 - **Notifications library updated**; nothing should look different (beta.46).
@@ -200,7 +204,7 @@ Shipped between v1.0.0-beta.5 and v1.0.0-beta.31. See each release for details.
 
 The `.aab` is for the Play Store, not for installing directly. There is no iPhone release yet.
 
-Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.57** (build 72).
+Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.59** (build 75).
 
 ## Install on Android
 
@@ -209,7 +213,7 @@ Betas are marked as pre-releases, so look through the **[Releases](../../release
 3. Open NOTORYX Connect and allow **Bluetooth**, **location** and **notifications** when asked.
 4. For a steady background link, set the app's battery use to **Unrestricted** (**More → Settings → Background connection** shows how).
 
-**Updating?** Newer betas install over older ones and keep your data. Don't uninstall first. The one exception: going from beta.56 or older to beta.57 needs a backup, uninstall and reinstall, because of the new signing key.
+**Updating?** Newer betas install over older ones and keep your data. Don't uninstall first. The one exception: going from beta.56 or older to beta.57 or newer needs a backup, uninstall and reinstall, because of the new signing key.
 
 **Coming from v0.1.3-beta.1 or earlier?** The app ID changed from `org.backcountrysignal.bastion` to `com.bastionmesh.connect`, so the new app installs separately. In the old app, make a backup (**More → Settings → Phone data backup / restore**), install the new app, restore the backup there, then uninstall the old one. You only do this once.
 
