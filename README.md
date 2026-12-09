@@ -37,11 +37,20 @@ Most mesh apps are built for poking at radios at your desk. NOTORYX Connect is b
 - **Try it without a radio.** Demo mode gives you a pretend radio and mesh to explore. Nothing is sent.
 - **It's free and open source.** GPL-3.0, independently built, with its own identity. In English, Spanish, French and German.
 
-## Latest: v1.0.0-beta.46 (23 November 2026)
+## Latest: v1.0.0-beta.60 (4 December 2026)
 
-**[v1.0.0-beta.46](../../releases/tag/v1.0.0-beta.46)** (build 50): an under-the-hood update to the notifications library. Nothing should look different. Includes everything from beta.45: a parked drive no longer adds distance, New chat stays above the keyboard, and **Point me to it** and **Check terrain** explain when a node has no position. Test beta.
+**[v1.0.0-beta.60](../../releases/v1.0.0-beta.60)** (build 76): sharing a drive with the public NOTORYX coverage map now takes far fewer steps. The sharing card sits at the top of the Drive screen, the app asks when a drive ends, one button sends every unsent drive, and you can choose to always upload. Sharing stays off until you turn it on. Test beta, not yet tried on a phone or with a radio.
+
+> **Android: new signing key.** Since beta.57 the app is signed with a new key, so newer betas won't install over beta.56 or older. Back up first (**Settings → Your data → Phone data backup**), uninstall Connect, install the newest beta, then restore. Updates work normally after that.
 
 ### New since beta.31
+- **Easier coverage sharing:** the card is at the top of the Drive screen, the app asks to upload when a drive ends, **Upload all unsent drives** sends the rest, and **Always upload when a drive ends** is there if you never want to be asked (beta.60).
+- **Coverage sharing:** add a finished drive to the public coverage map at coverage.meshmayhem.org. Off by default. Uploads hold areas about 1 km across, never your route, exact positions, messages or your radio's identity, and the first and last 2 areas of each drive are left out (beta.59).
+- **Clearer message results:** Heard by mesh, a plain reason when a message fails, one automatic retry when the other radio lacks your key, and Not confirmed for messages left waiting at disconnect (beta.58).
+- **Trace history, a message hops chart and a WebSocket Wi-Fi link** (beta.58).
+- **Save a backup to a folder on the phone**, with the password asked twice (beta.58).
+- **Wardriving:** drives pause on a dropped radio or GPS and carry on when it's back, radio settings saved per drive with filters, a Driving view, fade and Center on the coverage map, **Test signal here**, and an optional auto start when the radio connects (beta.57).
+- **Lists no longer hide their last lines** behind the navigation bar, and **traceroute shows where a path stops** (beta.57).
 - **Notifications library updated**; nothing should look different (beta.46).
 - **Parked drives stop adding distance**, New chat stays above the keyboard, and Point me / Check terrain explain when they are off (beta.45).
 - **Demo mode shows only its pretend nodes**, never nodes remembered from your real radio (beta.44).
@@ -190,13 +199,13 @@ Shipped between v1.0.0-beta.5 and v1.0.0-beta.31. See each release for details.
 
 | You have | Download | Notes |
 |---|---|---|
-| An Android phone (ARM64) | `NOTORYX-Connect-<version>-<build>.apk` | Signed with the release key. Check it with `SHA256SUMS.txt` and `SIGNATURE.txt` |
+| An Android phone (ARM64) | `NOTORYX-Connect-<version>-<build>.apk` | Signed with the release key (from beta.57, certificate SHA-256 `be16cd73…`). Check it with `SHA256SUMS-Android.txt` and `SIGNATURE.txt` |
 | A Mac (Intel or Apple silicon) | `NOTORYX-Connect-<version>-<build>-macOS-universal.zip` | Not notarized: right-click the app and choose **Open** the first time |
 | A Windows PC (64-bit) | `NOTORYX-Connect-<version>-<build>-Windows-x64-setup.exe` or `-Windows-x64.zip` | Installs for your user, no admin needed. Not code signed, so SmartScreen warns on first launch |
 
 The `.aab` is for the Play Store, not for installing directly. There is no iPhone release yet.
 
-Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.46** (build 50).
+Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.60** (build 76).
 
 ## Install on Android
 
@@ -205,7 +214,7 @@ Betas are marked as pre-releases, so look through the **[Releases](../../release
 3. Open NOTORYX Connect and allow **Bluetooth**, **location** and **notifications** when asked.
 4. For a steady background link, set the app's battery use to **Unrestricted** (**More → Settings → Background connection** shows how).
 
-**Updating?** Newer betas install over older ones and keep your data. Don't uninstall first.
+**Updating?** Newer betas install over older ones and keep your data. Don't uninstall first. The one exception: going from beta.56 or older to beta.57 or newer needs a backup, uninstall and reinstall, because of the new signing key.
 
 **Coming from v0.1.3-beta.1 or earlier?** The app ID changed from `org.backcountrysignal.bastion` to `com.bastionmesh.connect`, so the new app installs separately. In the old app, make a backup (**More → Settings → Phone data backup / restore**), install the new app, restore the backup there, then uninstall the old one. You only do this once.
 
