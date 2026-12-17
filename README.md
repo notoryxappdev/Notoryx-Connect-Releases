@@ -37,13 +37,20 @@ Most mesh apps are built for poking at radios at your desk. NOTORYX Connect is b
 - **Try it without a radio.** Demo mode gives you a pretend radio and mesh to explore. Nothing is sent.
 - **It's free and open source.** GPL-3.0, independently built, with its own identity. In English, Spanish, French and German.
 
-## Latest: v1.0.0-beta.60 (4 December 2026)
+## Latest: v1.0.0-beta.61 (16 December 2026)
 
-**[v1.0.0-beta.60](../../releases/v1.0.0-beta.60)** (build 76): sharing a drive with the public NOTORYX coverage map now takes far fewer steps. The sharing card sits at the top of the Drive screen, the app asks when a drive ends, one button sends every unsent drive, and you can choose to always upload. Sharing stays off until you turn it on. Test beta, not yet tried on a phone or with a radio.
+**[v1.0.0-beta.61](../../releases/tag/v1.0.0-beta.61)** (build 79, Android only): resend a failed message, delete a direct chat, export a chat as a CSV file, see reports from door, gate and motion sensors, and check another node's key with its owner. Connecting is steadier, and Disconnect works while a radio is still connecting. Test beta, checked on one phone with one radio.
+
+For macOS and Windows, the newest is **[v1.0.0-beta.60](../../releases/tag/v1.0.0-beta.60)** (build 76).
 
 > **Android: new signing key.** Since beta.57 the app is signed with a new key, so newer betas won't install over beta.56 or older. Back up first (**Settings → Your data → Phone data backup**), uninstall Connect, install the newest beta, then restore. Updates work normally after that.
 
 ### New since beta.31
+- **Chats:** **resend** failed messages, **delete** one direct chat, **export** any chat as a CSV file (not encrypted), the signal shown on incoming messages, and history that stays with its channel when channels are reordered (beta.61).
+- **Sensor reports** from doors, gates and motion sensors, and **Devices nearby** with a node's Paxcounter counts (beta.61).
+- **Key verification** with a 6-digit number, where both radios' firmware supports it, and clearer advice when a direct message fails because a key changed (beta.61).
+- **Radio settings:** more of them, with units, help and limits, and a setting the radio refused is reported as not saved (beta.61).
+- **Less battery use:** phone GPS rests while the phone is still (beta.61).
 - **Easier coverage sharing:** the card is at the top of the Drive screen, the app asks to upload when a drive ends, **Upload all unsent drives** sends the rest, and **Always upload when a drive ends** is there if you never want to be asked (beta.60).
 - **Coverage sharing:** add a finished drive to the public coverage map at coverage.meshmayhem.org. Off by default. Uploads hold areas about 1 km across, never your route, exact positions, messages or your radio's identity, and the first and last 2 areas of each drive are left out (beta.59).
 - **Clearer message results:** Heard by mesh, a plain reason when a message fails, one automatic retry when the other radio lacks your key, and Not confirmed for messages left waiting at disconnect (beta.58).
@@ -177,7 +184,7 @@ Shipped between v1.0.0-beta.5 and v1.0.0-beta.31. See each release for details.
 
 ### Backups and privacy
 - **Encrypted radio backup and restore:** settings, all channel slots, owner names and modules, encrypted with AES-256-GCM (PBKDF2, 600,000 iterations). Preview before restoring, then the result is read back from the radio. Device identity keys and session credentials are never included.
-- **Encrypted phone data backup** to a file: chats and queues for every radio, NodeVault, waypoints, field records and settings. Perfect for moving to a new phone. Restore rolls back if anything fails.
+- **Encrypted phone data backup** to a file: chats and queues for every radio, NodeVault, waypoints, field records and settings. Use this to move to a new phone: from beta.61, Google backup and phone-to-phone transfer don't copy the app's data. Restore rolls back if anything fails.
 - **Privacy & data** screen that lists exactly what's stored and what's sent, with buttons to delete chat history or all phone data.
 
 ### Look and feel
@@ -200,12 +207,12 @@ Shipped between v1.0.0-beta.5 and v1.0.0-beta.31. See each release for details.
 | You have | Download | Notes |
 |---|---|---|
 | An Android phone (ARM64) | `NOTORYX-Connect-<version>-<build>.apk` | Signed with the release key (from beta.57, certificate SHA-256 `be16cd73…`). Check it with `SHA256SUMS-Android.txt` and `SIGNATURE.txt` |
-| A Mac (Intel or Apple silicon) | `NOTORYX-Connect-<version>-<build>-macOS-universal.zip` | Not notarized: right-click the app and choose **Open** the first time |
-| A Windows PC (64-bit) | `NOTORYX-Connect-<version>-<build>-Windows-x64-setup.exe` or `-Windows-x64.zip` | Installs for your user, no admin needed. Not code signed, so SmartScreen warns on first launch |
+| A Mac (Intel or Apple silicon) | `NOTORYX-Connect-<version>-<build>-macOS-universal.zip` (newest: beta.60) | Not notarized: right-click the app and choose **Open** the first time |
+| A Windows PC (64-bit) | `NOTORYX-Connect-<version>-<build>-Windows-x64-setup.exe` or `-Windows-x64.zip` (newest: beta.60) | Installs for your user, no admin needed. Not code signed, so SmartScreen warns on first launch |
 
 The `.aab` is for the Play Store, not for installing directly. There is no iPhone release yet.
 
-Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.60** (build 76).
+Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.61** (build 79) for Android, and **v1.0.0-beta.60** (build 76) for macOS and Windows.
 
 ## Install on Android
 
