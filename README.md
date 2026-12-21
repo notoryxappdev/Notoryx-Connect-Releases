@@ -37,15 +37,19 @@ Most mesh apps are built for poking at radios at your desk. NOTORYX Connect is b
 - **Try it without a radio.** Demo mode gives you a pretend radio and mesh to explore. Nothing is sent.
 - **It's free and open source.** GPL-3.0, independently built, with its own identity. In English, Spanish, French and German.
 
-## Latest: v1.0.0-beta.63 (18 December 2026)
+## Latest: v1.0.0-beta.66 (21 December 2026)
 
-**[v1.0.0-beta.63](../../releases/tag/v1.0.0-beta.63)** (build 81, Android only): transmit test results go on the public coverage map, an opt-in leaderboard under a handle of your own, and links to your uploaded drives that you can take down at any time. Test beta; the new coverage and drive features have not been tried over the air yet.
+**[v1.0.0-beta.66](../../releases/tag/v1.0.0-beta.66)** (build 84, Android only): a Holiday theme, an SOS that keeps going until someone answers, an "Are you OK?" check for your team, an app PIN and a silent radio warning. Test beta; the safety features passed automated tests but have not been tried over the air yet.
 
 For macOS and Windows, the newest is **[v1.0.0-beta.60](../../releases/tag/v1.0.0-beta.60)** (build 76).
 
 > **Android: new signing key.** Since beta.57 the app is signed with a new key, so newer betas won't install over beta.56 or older. Back up first (**Settings → Your data → Phone data backup**), uninstall Connect, install the newest beta, then restore. Updates work normally after that.
 
 ### New since beta.31
+- **Holiday theme** with Santa, the elf, the snowman and friends (beta.66).
+- **SOS keeps going** until a trip contact replies or you stop it, and the notification says when someone has answered. **Are you OK?** asks your trip contacts for a quick answer (beta.66).
+- **App PIN and duress PIN** for the lock screen, and **a warning when the radio looks connected but has gone silent** (beta.66).
+- **SOS from a keyboard**, a live **Map as a list** with recent radio routes, and spoken progress in settings and backups (beta.66).
 - **Coverage sharing:** transmit test results on the public map, an opt-in **leaderboard** with a handle of your own, and **drive links** you can share and take down (beta.63).
 - **Transmit test** (off by default): during a drive, a tiny paced test packet shows whether your own signal reached the mesh from that spot. Tested squares show on the drive map, solid with a tick when heard and dashed with a cross when not (beta.62).
 - **Gaps to drive** within 3 km, **new ground** counted for each drive, and **who relayed for you** (beta.62).
@@ -217,7 +221,7 @@ Shipped between v1.0.0-beta.5 and v1.0.0-beta.31. See each release for details.
 
 The `.aab` is for the Play Store, not for installing directly. There is no iPhone release yet.
 
-Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.63** (build 81) for Android, and **v1.0.0-beta.60** (build 76) for macOS and Windows.
+Betas are marked as pre-releases, so look through the **[Releases](../../releases)** list rather than only at "Latest". The newest is **v1.0.0-beta.66** (build 84) for Android, and **v1.0.0-beta.60** (build 76) for macOS and Windows.
 
 ## Install on Android
 
