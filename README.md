@@ -39,7 +39,7 @@ Most mesh apps are built for poking at radios at your desk. NOTORYX Connect is b
 
 ## Latest: v1.0.0-beta.66 (21 December 2026)
 
-**[v1.0.0-beta.66](../../releases/tag/v1.0.0-beta.66)** (build 84, Android only): a Holiday theme, an SOS that keeps going until someone answers, an "Are you OK?" check for your team, an app PIN and a silent radio warning. Test beta; the safety features passed automated tests but have not been tried over the air yet.
+**[v1.0.0-beta.66](../../releases/tag/v1.0.0-beta.66)** (build 84, Android only): a Holiday theme, an SOS that keeps going until someone answers, an "Are you OK?" check for your team, an app PIN and a silent radio warning. Test beta; SOS and "Are you OK?" were tried over the air between two radios on beta.64, while the PINs and the silent radio warning have passed automated tests only.
 
 For macOS and Windows, the newest is **[v1.0.0-beta.60](../../releases/tag/v1.0.0-beta.60)** (build 76).
 
